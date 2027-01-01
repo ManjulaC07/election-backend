@@ -5,7 +5,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/candidates")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://election-frontend-deploy-seven.vercel.app"
+})
 public class CandidateController {
 
     private final CandidateRepository candidateRepository;
